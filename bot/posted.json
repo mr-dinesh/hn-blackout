@@ -966,5 +966,47 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3enxhnl5z2y",
     "mastodon": "https://mastodon.social/@browncoolie/117693970958760218"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Shadow Server Silence",
+    "poem": [
+      "fear'",
+      "Silently",
+      "degrading",
+      "consumes",
+      "pristine",
+      "curse",
+      "EOL",
+      "sabotage",
+      "what",
+      "the",
+      "fuck"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "Attention Kmart shoppers – music played over the store PA",
+      "Get a Cable Modem Go to Jail (1999)",
+      "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "Vernor Vinge: The curse of the mummy's tomb (1992)",
+      "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "PocketBase has moved off GitHub",
+      "Optimizing Rustc's next trait solver",
+      "Show HN: I made a tiny live replica of SFO",
+      "Gmail \"Send as\" ends January 2027",
+      "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "Domes",
+      "Silently degrading the model's capabilities is sabotage",
+      "Guitar Hero, but for Hand Bells",
+      "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "Computer Disease (2020)",
+      "Audible removes download option for purchased audiobooks",
+      "The importance of understanding what the fuck is going on"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3h77echcs2m",
+    "mastodon": "https://mastodon.social/@browncoolie/117699688186987753"
   }
 ]
