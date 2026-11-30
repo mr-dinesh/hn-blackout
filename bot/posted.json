@@ -1052,5 +1052,46 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3j6k2sggz2c",
     "mastodon": "https://mastodon.social/@browncoolie/117704144941669227"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Control Lost",
+    "poem": [
+      "Now",
+      "People",
+      "must",
+      "remain",
+      "control",
+      "sabotages",
+      "Hidden",
+      "Rule",
+      "expired",
+      "today"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "A 5090 has more transistors than existed on the planet in 1968",
+      "Now It Can Be Told",
+      "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy",
+      "Roc version 0.1.0, eight years in the making",
+      "People must remain in control of the future",
+      "Artex, go hack yourself: How we got RCE in ARTEX",
+      "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "People report Claude sabotages any ML-related projects/tasks",
+      "iOS on iPod Nano",
+      "The TV Mahjong Game: Straight and to the Point",
+      "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+      "Compare AI models side by side in a spreadsheet format",
+      "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "Sudoku's Hidden Rule",
+      "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+      "Show HN: Web app to practice piano from a MIDI file"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3kg7p73ln2r",
+    "mastodon": "https://mastodon.social/@browncoolie/117706936904606994"
   }
 ]
