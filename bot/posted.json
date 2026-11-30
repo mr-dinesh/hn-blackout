@@ -1008,5 +1008,49 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3h77echcs2m",
     "mastodon": "https://mastodon.social/@browncoolie/117699688186987753"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Martian Fertility Surprises",
+    "poem": [
+      "Cyanobacterium",
+      "indirectly",
+      "boosts",
+      "surprise",
+      "pregnancies",
+      "Boneyard",
+      "Martian",
+      "conditions",
+      "Nearly",
+      "2B",
+      "exposed",
+      "Banned",
+      "Destruction"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "Sudoku's Hidden Rule",
+      "Claude and I found a dwarf planet candidate",
+      "Post-quantum encryption adoption",
+      "The state of Rust allocators in 2026: stabilised",
+      "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "If you want failover to work well, use it often",
+      "Self-hosted software development factory",
+      "Historic Great Lakes Bulker Departs for Boneyard",
+      "Cyanobacterium can adapt to simulated Martian conditions",
+      "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "New York Ban AI Chatbot Toys for 5 Years",
+      "Emulator for Symbolics XL-1200 Lisp machine",
+      "Nearly 2B credentials exposed in a publicly accessible database",
+      "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "Banned from Google?",
+      "So, I rewrote my game in C3",
+      "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "How to Brew Solar Powered Coffee",
+      "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "Mass Destruction of Weapons"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3j6k2sggz2c",
+    "mastodon": "https://mastodon.social/@browncoolie/117704144941669227"
   }
 ]
