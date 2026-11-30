@@ -63,7 +63,7 @@ To preview locally without posting:
 ```bash
 pip install -r bot/requirements.txt
 python bot/post_poem.py --dry-run   # writes bot/out/preview.png and prints the post text
-# needs Chromium: python -m playwright install chromium, or CHROME_PATH=/usr/bin/chromium
+# needs Chromium: python -m playwright install chromium (or point CHROME_PATH at a Chromium binary)
 ```
 
 Fonts (IM Fell English, Playfair Display) are vendored in `bot/fonts/` under the SIL Open Font License.
