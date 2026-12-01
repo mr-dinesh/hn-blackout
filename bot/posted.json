@@ -1093,5 +1093,45 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3kg7p73ln2r",
     "mastodon": "https://mastodon.social/@browncoolie/117706936904606994"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Fading Light Memories",
+    "poem": [
+      "Cryptopocalypse",
+      "–",
+      "A",
+      "GTA",
+      "Caine",
+      "dying",
+      "Unnatural",
+      "values",
+      "Z2RAM",
+      "Claims"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "Amazon Ergo: A fast, cost-effective open-weights model",
+      "Advent of Code 2026",
+      "GTA 6 and the Weaponization of Copyright",
+      "ATProto's private data protocol is now in beta",
+      "Ty 1.0: Fast Python type checker and language server",
+      "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "Cryptopocalypse",
+      "TCP/IP over the air with LinHT",
+      "Micromorts – visualizing your chances of dying doing everyday activities",
+      "How Neo4j built a graph database in 20 years and 10 weeks",
+      "Michael Caine has died",
+      "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "Coalescing small writes on object storage",
+      "The invention of the supermarket",
+      "Goals don't work. Rely on your values",
+      "Unnatural Maths",
+      "Baggins End",
+      "Cause of FAA systems failure that grounded flights identified, L3Harris says"
+    ],
+    "mastodon": "https://mastodon.social/@browncoolie/117713232275795462"
   }
 ]
