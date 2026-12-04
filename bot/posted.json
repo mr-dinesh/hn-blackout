@@ -1170,5 +1170,45 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3qbaegs7a2b",
     "mastodon": "https://mastodon.social/@browncoolie/117720097415302082"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Ephemeral Quantum Whispers",
+    "poem": [
+      "quit",
+      "Laravel",
+      "hooks",
+      "–",
+      "defiant",
+      "emergency",
+      "(2024)",
+      "Permission",
+      "Warning",
+      "behind"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "I quit big tech to build with AI",
+      "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "Qwen4-35B-A3B",
+      "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "How far behind are open-weight models?",
+      "Rex is now available to everyone",
+      "Post-quantum key exchange in Tailscale v1.106",
+      "Cloudflare will be fully post-quantum in 2027",
+      "Laravel for COBOL",
+      "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "Prelude 9B open European model",
+      "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "Launching S3 Wormhole",
+      "Fingerprinting Chess Players by Their Move Timings",
+      "Qwen4 35B A3B – Artificial Analysis",
+      "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "Personal Finance in Claude",
+      "The post-quantum right answers for December 2026"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3sxuxljj22u"
   }
 ]
