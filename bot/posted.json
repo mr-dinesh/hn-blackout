@@ -1210,5 +1210,42 @@
       "The post-quantum right answers for December 2026"
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3sxuxljj22u"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Falling Into Debt",
+    "poem": [
+      "My",
+      "Rare",
+      "destroyed",
+      "future",
+      "upending",
+      "man's"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "My OpenAI Dot made a discovery without me asking",
+      "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "What broke when I enabled PQC for Git and SSH",
+      "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "Tinybrowser: A browser running directly in the browser",
+      "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "Into which trinitarian heresy hath ye fallen?",
+      "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "Claude still falls for old jailbreak exploits",
+      "Rare books destroyed in truck crash, upending Oakland man's future",
+      "The Demise of Deno",
+      "Our next chapter: Thunderbird Technologies Corporation",
+      "Intellectual Debt After Generative AI",
+      "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "Measuring model capabilities for pacing the frontier",
+      "Open Source Volumetric Capture"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3vmual4ao2u",
+    "mastodon": "https://mastodon.social/@browncoolie/117732174191964465"
   }
 ]
