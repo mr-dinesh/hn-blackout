@@ -1328,5 +1328,47 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n43igniejh2c",
     "mastodon": "https://mastodon.social/@browncoolie/117745373631257784"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Notified by Shadows",
+    "poem": [
+      "(YC",
+      "S23)",
+      "No",
+      "(2023)",
+      "–",
+      "'We",
+      "vibecoding",
+      "in",
+      "the",
+      "field",
+      "now?"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "GitHub needs collective moderation primitives",
+      "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "Critical Vulnerability Chain in TeamViewer Clients",
+      "Small acts of kindness matter more than you think (2023)",
+      "Lawmakers Probe Data Security at ID Verification Firms",
+      "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "Materia-UI: A Final Fantasy VII UI component library",
+      "Tesla and SpaceX end talks over merger",
+      "Converge (YC S23) is hiring a product engineer (NYC)",
+      "If you use Tokio, you should override the default allocator",
+      "Bento: Take Software Apart",
+      "Little Snitch 7 is available",
+      "They are vibecoding in the field",
+      "The Flattening of Culture Enters the A.I. Era",
+      "NamiOS: Declarative, Opinionated and Polished Linux",
+      "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "So all software is free as in money now?",
+      "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n43zr6xet327",
+    "mastodon": "https://mastodon.social/@browncoolie/117746593107008895"
   }
 ]
