@@ -1287,5 +1287,46 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n3xuyhefbh2b",
     "mastodon": "https://mastodon.social/@browncoolie/117737249888890621"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Frozen Algorithms",
+    "poem": [
+      "No",
+      "Problem",
+      "false",
+      "Linux",
+      "–",
+      "break",
+      "Z86_PC",
+      "December",
+      "Lean",
+      "cryptogram"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "RCE Exploit in TeamViewer",
+      "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "The smooth 4D Poincaré conjecture is false",
+      "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "Hardware design rules you should never break",
+      "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+      "When your kids cut snowflakes this December, teach them prime factorization",
+      "Tesla, SpaceX Call Off Merger Talks",
+      "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "FreeCAD 26.3 released, moving to three releases a year",
+      "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "So all software is free as in money now?",
+      "Show HN: Low-Poly Version of Helsinki",
+      "NSA weighing restrictions on AI-powered cryptography work",
+      "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "Visited Links Are Purple",
+      "I Found an RCE on www.google.com",
+      "Chess Openings",
+      "Optimizing beyond the compiler with kernel‑checked equivalence proofs",
+      "Cracking the cryptogram in a Zürich law firm's window"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n43igniejh2c",
+    "mastodon": "https://mastodon.social/@browncoolie/117745373631257784"
   }
 ]
