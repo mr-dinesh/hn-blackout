@@ -376,6 +376,9 @@ def save_state(entries):
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 
+EARLIEST_HOUR = 8   # IST; see main()
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--dry-run", action="store_true", help="render bot/out/preview.* and print the post; post nothing")
@@ -384,7 +387,14 @@ def main():
                     help="post to this platform only (e.g. to add one that was missed today)")
     args = ap.parse_args()
 
-    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date()  # IST
+    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30)))  # IST
+    today = now.date()
+    # GitHub sometimes starts a scheduled run many hours late, past midnight IST, where it
+    # would take the new day's poem in the small hours. Nothing posts before 08:00 IST;
+    # the 09:00 run (cron or the lab timer) covers the day.
+    if now.hour < EARLIEST_HOUR and not (args.dry_run or args.force):
+        print(f"{now:%H:%M} IST is before {EARLIEST_HOUR}:00; leaving today's poem for the 09:00 run.")
+        return
     state = load_state()
     if not args.dry_run and not args.force and any(e.get("date") == today.isoformat() for e in state):
         print(f"Already posted for {today}; use --force to post again.")
