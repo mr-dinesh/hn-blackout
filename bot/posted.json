@@ -1411,5 +1411,42 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n47gfa6dce2m",
     "mastodon": "https://mastodon.social/@browncoolie/117754236945472400"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Feral Memories",
+    "poem": [
+      "Universal",
+      ".NET",
+      "ferried",
+      "Dario",
+      "–",
+      "–"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "The internet needs new locks. Don't let NSA pick them",
+      "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      ".NET Framework flaw lets unauthenticated attackers run code",
+      "After Oakland installed classroom air purifiers, kids missed less school",
+      "Theta – A foundation model trained on neural network weights directly",
+      "US draft law that could restrict publication of open weights AI models [pdf]",
+      "Ancient islanders ferried wallabies across the open sea",
+      "GPUI Has Its Own Repository",
+      "Oil Wells Hidden in Plain Sight in L.A",
+      "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "Ask HN: What are the best resources/examples for writing well?",
+      "Anthropic announces Explore, a Claude artifacts app store",
+      "Proofs for Free",
+      "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+      "Plants That Live Off Fungi"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n4c4eosnll2z",
+    "mastodon": "https://mastodon.social/@browncoolie/117760287369803329"
   }
 ]
