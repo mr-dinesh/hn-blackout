@@ -1448,5 +1448,47 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n4c4eosnll2z",
     "mastodon": "https://mastodon.social/@browncoolie/117760287369803329"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Fading Light",
+    "poem": [
+      "GitLab",
+      "Role",
+      "Evangelion",
+      "need",
+      "–",
+      "hide",
+      "thinking",
+      "language",
+      "Firmware",
+      "grandma",
+      "experience"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "GitLab pushes a prompt injection to every instance",
+      "Pretraining Data Can Play a Large Role in Misalignment",
+      "Bring back netbooks please",
+      "Evangelion UI",
+      "Attention really is all you need",
+      "Gemini Transcribe 1",
+      "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "An Anthropic AI tried to hide its thinking in a made-up language",
+      "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "Artex: AI autonomous penetration testing system",
+      "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "Qwen-SVG",
+      "A Show HN with 2 points and no comments got 60 cold emails",
+      "Visualizing code helps a lot",
+      "Grafana introduces open-weight models for Observability",
+      "Generic drug names come from two women in Chicago (2019)",
+      "German restaurant serves up the full grandma experience",
+      "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "MyTcl Is a Tcl/Tk IDE"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n4ehe234jo22",
+    "mastodon": "https://mastodon.social/@browncoolie/117765563780069195"
   }
 ]
