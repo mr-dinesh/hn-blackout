@@ -1532,5 +1532,44 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n4gxtjglve2a",
     "mastodon": "https://mastodon.social/@browncoolie/117771227223484071"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Ephemeral Human Landscapes",
+    "poem": [
+      "I",
+      "in",
+      "FPGA",
+      "SAE",
+      "pre-auth",
+      "DoS",
+      "dies",
+      "80"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "I found re-used images in Alzheimer's papers",
+      "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "The abc conjecture [pdf]",
+      "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "Installing PWA just became way easier",
+      "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "Cat Petting Simulator",
+      "Zinc: An OCaml Bytecode CPU on FPGA",
+      "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "Teaching distributed SQLite to agree on what time it is",
+      "Play accordion on your laptop keyboard",
+      "Acorn Computers co-founder Chris Curry dies aged 80",
+      "Critical security update in Home Assistant 2026.12.2",
+      "BMDS – Bare Metal Do Stuff",
+      "Ask HN: What are your favorite niche books?",
+      "Building a 3″ 1S Toothpick FPV Drone",
+      "Algebraic Independence of Odd Zeta Values [pdf]",
+      "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "A Brain Tumor Patient's Journey",
+      "How Diplomats See the World"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n4jjuy6vcp2v",
+    "mastodon": "https://mastodon.social/@browncoolie/117777000679237898"
   }
 ]
