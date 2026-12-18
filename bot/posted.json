@@ -1708,5 +1708,45 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n4tndfnueu2v",
     "mastodon": "https://mastodon.social/@browncoolie/117799761456862206"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Fleeting Digital Shadows",
+    "poem": [
+      "NoModem",
+      "Mistral",
+      "Gmail",
+      "Friends",
+      "Goodbye",
+      "Keycloak",
+      "Magnolia",
+      "Unshredding",
+      "Epstein"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "The Hacker News community in your city",
+      "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "Mistral 5 Nano and Flash",
+      "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "Bill C-22's passage is a generational mistake",
+      "Gmail \"Send as\" for third-party accounts is staying",
+      "Internet Friends",
+      "Goodbye Electron: Native desktop and web on Rune",
+      "Keycloak authentication bypass/account takeover vulnerability",
+      "Formally Verifying Signal's Security at the Machine-Code Level",
+      "Magnolia, a free post-quantum CA operated in Europe",
+      "1Password autofill leaked name, email and partial card numbers",
+      "Mathocalypse Tracker",
+      "Unshredding the Epstein Files",
+      "Claude Conjectures",
+      "My first hardware project in Shenzhen",
+      "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "GCC, Clang and Rust string sorting is quadratically slow",
+      "Own Your Phone"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n4wjul2czs2v",
+    "mastodon": "https://mastodon.social/@browncoolie/117806273072032160"
   }
 ]
