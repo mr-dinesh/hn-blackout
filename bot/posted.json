@@ -1789,5 +1789,46 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n4yobunclw25",
     "mastodon": "https://mastodon.social/@browncoolie/117811087603375077"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Mysterious Winter Codes",
+    "poem": [
+      "Don't",
+      "refuses",
+      "blind",
+      "atop",
+      "cool",
+      "threats",
+      "Knockoffs",
+      "Brilliant",
+      "Diné",
+      "Retains"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "Don't pay Claude API rates",
+      "Claudnt: A chatbot that refuses every request",
+      "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "What code looks like when you're blind",
+      "City Wikis could make the internet kinda fun again",
+      "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "Notes from atop the A.I. summit",
+      "FLAME: Modified LAME MP3 encoder",
+      "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "The idea was so cool I just had to try it",
+      "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "Brilliant computer chip Diné weaving",
+      "1Password to stop using Linux devices after fake job interview led to breach",
+      "MIT + NO CLAUDE License (MITNC-1.0)",
+      "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "The Core Math Behind Transformers Was Invented in Soviet Georgia"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n533niyyyv22",
+    "mastodon": "https://mastodon.social/@browncoolie/117816531360259972"
   }
 ]
