@@ -1830,5 +1830,43 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n533niyyyv22",
     "mastodon": "https://mastodon.social/@browncoolie/117816531360259972"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Moonlit Code Fragments",
+    "poem": [
+      "Goodbye",
+      "Mistral",
+      "hit",
+      "exponential",
+      "Hacks",
+      "Undocumented",
+      "Iskierka"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "Goodbye, Anthropic",
+      "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "I got a live feed of everyone's Gemini chat titles",
+      "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "Mistral 5 Architecture Notes",
+      "Ask HN: What are your predictions for 2027?",
+      "Anthropic to block Claude from being used to pretrain new AI models",
+      "Anthropic's developer backlash has officially broken a GitHub record",
+      "Mixture-of-Loops Transformer",
+      "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "A 17 year old macOS bug",
+      "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "Iskierka – programming language for synthetic data generation",
+      "It took me 13 years to build a successor to Excel VBA",
+      "Show HN: A web browser for going down rabbit holes",
+      "Show HN: Which way should your coffee lid hole point?"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n55m24uele2q",
+    "mastodon": "https://mastodon.social/@browncoolie/117822188814772865"
   }
 ]
