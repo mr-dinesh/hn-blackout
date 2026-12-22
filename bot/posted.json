@@ -1868,5 +1868,50 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n55m24uele2q",
     "mastodon": "https://mastodon.social/@browncoolie/117822188814772865"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "When Shadows Accelerate",
+    "poem": [
+      "Kimi",
+      "Flash",
+      "influence",
+      "government",
+      "regulations",
+      "Distilled",
+      "KokoroTTS",
+      "Golden",
+      "Gate",
+      "Voyager",
+      "malicious",
+      "agent",
+      "skills",
+      "scandal"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "Opus 5.6 can't write a tokenizer",
+      "Kimi K3.2 Flash",
+      "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "Opus 5.6 and Sonnet 5.6",
+      "Don't cancel your subscriptions, open-source your traces",
+      "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "Upload your agent logs to accelerate open-source LLM research",
+      "Apple Container (2025)",
+      "Pi Roam",
+      "Google Antigravity on Android and iOS",
+      "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "macOS Golden Gate 27.3.1 Released",
+      "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "OpenAI Voyager",
+      "slean: A faster, drop-in Lean 4 toolchain that just works",
+      "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "A cheating scandal at the world stone skimming championship",
+      "IACR Board Statement on AI and the Future of Open Cryptographic Research"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5a4henb3d2v",
+    "mastodon": "https://mastodon.social/@browncoolie/117827847432151851"
   }
 ]
