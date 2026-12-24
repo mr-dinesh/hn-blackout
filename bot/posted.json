@@ -1954,5 +1954,43 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5cmxiclkv2j",
     "mastodon": "https://mastodon.social/@browncoolie/117833512261105082"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "The Digital Abyss",
+    "poem": [
+      "Sonnet",
+      "for",
+      "A",
+      "Issue",
+      "[pdf]",
+      "Nash",
+      "Equilibrium"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "A Sonnet for Another Machine",
+      "We are entering the software singularity",
+      "Shellvetica",
+      "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "I Stand with ASML",
+      "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "Show HN: Tracking HN sentiment on AI labs and their models",
+      "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "The PalmPilot was a software wonderland–no app store required",
+      "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "Warn HN: Vultr server down for 3 days, support unreachable",
+      "Paged Out Issue #10 [pdf]",
+      "Beating optimized CUDA with ordinary Rust",
+      "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "The Tragedy of WebRTC",
+      "Ono-Sendai Model 7"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5f5ezdref2h",
+    "mastodon": "https://mastodon.social/@browncoolie/117839171644691500"
   }
 ]
