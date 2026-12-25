@@ -1992,5 +1992,42 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5f5ezdref2h",
     "mastodon": "https://mastodon.social/@browncoolie/117839171644691500"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "hollow city sounds",
+    "poem": [
+      "New",
+      "Merry",
+      "Hackintosh",
+      "sewers.",
+      "survives",
+      "(2023)"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "Open-source AI backers are organizing for a Washington fight",
+      "What's New in Ruby 4.1",
+      "Getting Started with Open Models",
+      "Backdoor in upstream anacron since Dec 2025",
+      "Zerotier Data Security Incident",
+      "A full 0-click AirDrop chain from a TLS bug",
+      "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "Tell HN: Merry Christmas",
+      "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "The hard problem of consciousness doesn't correlate with anything",
+      "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "Roc is sans-io",
+      "Shellvetica",
+      "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "Show HN: Say Sans – see how English sounds",
+      "I spent three months investigating Pangram's false positives",
+      "An Ode to Header Files (2025)",
+      "The IBM mainframe: How it runs and why it survives (2023)",
+      "I built a live commentator for my kids' table hockey game",
+      "Cutting files is a broken abstraction"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5hqxmbdrh2q",
+    "mastodon": "https://mastodon.social/@browncoolie/117845053050178633"
   }
 ]
