@@ -2069,5 +2069,45 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5k6dewgdj22",
     "mastodon": "https://mastodon.social/@browncoolie/117850497270778335"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "No Signal Found",
+    "poem": [
+      "later",
+      "Pirate",
+      "How",
+      "bitter",
+      "–",
+      "Aristotle",
+      "The",
+      "no",
+      "Roughly"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "Tell HN: Everyone is building something and no one is using anything",
+      "UK Pirate Radio – Archive of British pirate radio stations",
+      "Is buffer overflow detection already clean in Qwen3-32B?",
+      "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "I Used to Place Every Brick",
+      "Show HN: An ESP32 Car Gauge",
+      "Ask HN: How Would AI Smell?",
+      "The Art of the Holzhausen",
+      "How BART Works",
+      "The bitter lesson of biology: Compute doesn’t always win",
+      "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "Rethinking the Linux desktop as a terminal multiplexer",
+      "Roughly Here: Finds where you are from network delay alone",
+      "We Built the Saturn V",
+      "Proxmox VE flaw lets container console users run commands as root on the host",
+      "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "Kioxia develops firmware-based SSD recovery for radiation errors in orbit"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5ms5fa24y2z",
+    "mastodon": "https://mastodon.social/@browncoolie/117856395061939485"
   }
 ]
