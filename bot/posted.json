@@ -2109,5 +2109,47 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5ms5fa24y2z",
     "mastodon": "https://mastodon.social/@browncoolie/117856395061939485"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Ephemeral Code Dreams",
+    "poem": [
+      "up",
+      "no",
+      "ETA",
+      "trojan",
+      "utopia",
+      "arbitrary",
+      "code",
+      "leap",
+      "frog",
+      "Collision",
+      "Ove-the-Air"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "M4 Max on Linux: up to 2.8× the battery life",
+      "Pulling up the ladder, locking down the future",
+      "Writing Leads to Thinking (and Not the Other Way Around)",
+      "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "AI in 2050: Three obsessions and a utopia",
+      "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "My Little Software Factory",
+      "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "Show HN: Multiplayer ADE for Teams Alignment",
+      "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "New Collision Attacks on SHA-512",
+      "Why people don't use RSS readers",
+      "Ask HN: Why don't tech workers have a strong union?",
+      "Everything I know about arithmetic tensor geometry",
+      "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "Model_Citizens: 40th Chaos Communication Congress",
+      "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5pcclg7i52k",
+    "mastodon": "https://mastodon.social/@browncoolie/117862036028978524"
   }
 ]
