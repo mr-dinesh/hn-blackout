@@ -2195,5 +2195,49 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5rpuzm7co25",
     "mastodon": "https://mastodon.social/@browncoolie/117867494987795044"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Flickers of Memory",
+    "poem": [
+      "Unauthorized",
+      "exfiltration",
+      "from",
+      "father",
+      "detects",
+      "people",
+      "through",
+      "a",
+      "closed",
+      "door",
+      "without",
+      "password",
+      "lost"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "A 26-year-old glibc bug that gives you root without a password",
+      "Ask HN: Best short but information dense books?",
+      "Happy 17th Birthday to Krebsonsecurity.com",
+      "Unauthorized exfiltration from a testing environment",
+      "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "Europe's Electricity, Live",
+      "Why is everyone making the same game?",
+      "The next wave of software innovation will come from removing layers",
+      "A £6 radar motion sensor that detects people through a closed door",
+      "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "We have forgotten that privacy is a means, not a goal [video]",
+      "1700 rave tapes uploaded to the Internet Archive",
+      "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "String operations are evil",
+      "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "Building a joyful and extensive font-testing machine",
+      "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "ChatGPT is not your friend",
+      "Building a Statically Typed Shell"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5ubij3u3y2z",
+    "mastodon": "https://mastodon.social/@browncoolie/117873237623751431"
   }
 ]
