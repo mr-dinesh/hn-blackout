@@ -2278,5 +2278,49 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5wtgtybea2p",
     "mastodon": "https://mastodon.social/@browncoolie/117879004273946646"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Frayed Human Connections",
+    "poem": [
+      "erroneously",
+      "shared",
+      "fraud",
+      "aggressivly",
+      "some",
+      "hope",
+      "Honest",
+      "errors",
+      "raise",
+      "questions",
+      "dead",
+      "bacteria",
+      "local"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "River-1-Base: 2.66T-parameter open-weight model",
+      "Chat titles and location data erroneously shared with fraud prevention provider",
+      "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "Claude Sift Beacon Evidence",
+      "The $25B Eigenvector [pdf]",
+      "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "Open Problems in History",
+      "Tell HN: Today I have some hope about programming",
+      "Grok 5 and River-1-Base",
+      "Grok 5",
+      "What Do People Do All Day?",
+      "Fil-C Forks",
+      "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "Ask HN: Good Alternatives to Claude?",
+      "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+      "Open Game Master – Self Hosted D&D Server with AI DM",
+      "AI isn't out of control. Its CEOs are",
+      "Bingo 2027",
+      "ChatGPT Desktop uploads local code with training and analytics off",
+      "Interesting Research from 1926"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5zb5mhl6i2k",
+    "mastodon": "https://mastodon.social/@browncoolie/117884472857276300"
   }
 ]
