@@ -2322,5 +2322,49 @@
     ],
     "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n5zb5mhl6i2k",
     "mastodon": "https://mastodon.social/@browncoolie/117884472857276300"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Fading Light Signals",
+    "poem": [
+      "What",
+      "TRELLIS.3",
+      "–",
+      "Out-of-order",
+      "localhost",
+      "has",
+      "left",
+      "in",
+      "the",
+      "dream",
+      "cold",
+      "shutting",
+      "down"
+    ],
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "headlines": [
+      "Ask HN: What tools are you using to avoid AI lock in?",
+      "2026 in LLMs: The year of tools in a loop",
+      "TRELLIS.3",
+      "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "Vim flaw allows Linux, macOS command execution when opening files",
+      "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "localhost has automatic subdomains",
+      "OpenAudible has been discontinued",
+      "What if the bottleneck is software demand, not supply?",
+      "Detecting speech without AI in just 18 KiB of C",
+      "Turn your Mermaid architecture into claymotion",
+      "Is there anything left in the dream of cold fusion?",
+      "Ask HN: What hidden gems did you ship in 2026?",
+      "The frustrations of Show HN in the AI age",
+      "Tell HN: Travis CI shutting down by July 2027",
+      "Ask HN: What career will you switch to when AI replaces developers?",
+      "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "Newer Claude seems more willing to implement user tracking"
+    ],
+    "bluesky": "at://did:plc:o25upiamim3ydgfhp53lwmoq/app.bsky.feed.post/3n63s4xt7zm26",
+    "mastodon": "https://mastodon.social/@browncoolie/117890171167488755"
   }
 ]
